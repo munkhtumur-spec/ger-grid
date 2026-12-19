@@ -2,6 +2,10 @@
 
 **Munkhtumur Chinzorig** · Research dataset · Version 12.0.0
 
+[Research website](https://munkhtumur-spec.github.io/ger-grid/) · [Release files](https://github.com/munkhtumur-spec/ger-grid/releases/tag/v12.0.0) · [Zenodo DOI 10.5281/zenodo.25419919](https://doi.org/10.5281/zenodo.25419919)
+
+Chinzorig, M. (2026). *GER GRID V12: Constraint-aware computational ger-neighborhood design* (Version 12.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25419919
+
 This computational study explores a synthetic one-hectare ger-neighborhood block in Ulaanbaatar with twelve household plots. It evaluates geometry, access and infrastructure constraints under specified research assumptions.
 
 Of 985 unique configurations, 619 failed at least one required check and 366 remained unverified. The admissible Pareto table was empty. These results apply to the configurations and assumptions evaluated. Field calibration, site surveys and regulatory approval remain outstanding.

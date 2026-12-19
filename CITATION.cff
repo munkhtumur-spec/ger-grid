@@ -13,3 +13,7 @@ keywords:
   - constraint evaluation
   - computational design
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25419919"
+date-released: 2026-12-19
+repository-code: "https://github.com/munkhtumur-spec/ger-grid"
+url: "https://munkhtumur-spec.github.io/ger-grid/"
