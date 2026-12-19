@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GER GRID V12</title>
+<style>
+body{margin:0;background:#f3f1eb;color:#182822;font:1.125rem/1.6 system-ui,sans-serif}
+main{max-width:47rem;margin:auto;padding:4rem 1.5rem}
+h1{font:clamp(3rem,10vw,6rem)/1 Georgia,serif;margin:0}
+h2{margin-top:2rem}dl{display:flex;flex-wrap:wrap;gap:1rem}
+dl div{border-top:2px solid #547568;padding-top:.5rem;min-width:9rem}
+dd{margin:0;font-size:2rem;font-weight:700}
+a{color:#145847}meter{display:block;width:100%;height:1.6rem}main{overflow-wrap:anywhere}@media(max-width:480px){main{padding:2rem 1rem}dl{display:grid;grid-template-columns:1fr 1fr}dl div{min-width:0}}
+</style>
+</head>
+<body><main>
+<h1>GER GRID V12</h1>
+<p><strong>Munkhtumur Chinzorig</strong> · Research dataset · v12.0.0</p>
+<p>A computational study of geometry, household access and infrastructure in a synthetic ger-neighborhood block in Ulaanbaatar.</p>
+<h2>Configuration results</h2>
+<dl><div><dt>Evaluated</dt><dd>985</dd></div><div><dt>Failed</dt><dd>619</dd></div><div><dt>Unverified</dt><dd>366</dd></div><div><dt>Admitted</dt><dd>0</dd></div></dl>
+<p>Each failed configuration violated at least one required check. Unverified configurations had outstanding required checks. The study used synthetic layouts and modeled stress cases. Field calibration and site-specific engineering review remain outstanding.</p>
+<h2>What limited the layouts?</h2>
+<p>How could twelve household plots share one hectare while preserving access to water, winter sunlight and space for infrastructure? The study varied layouts, terrain, development phases and crossing locations. Only matching cases could use detailed engineering evidence.</p>
+<label>Failed a required check · 619 of 985<meter min="0" max="985" value="619">62.8%</meter></label>
+<label>Still unverified · 366 of 985<meter min="0" max="985" value="366">37.2%</meter></label>
+<p>In 526 configurations, the water kiosk fell short of a 25 m separation screen from sanitation pits. This was a scenario assumption. Failures can overlap. No configuration qualified for the final trade-off comparison.</p>
+<h2>How to read the results</h2>
+<p>A structured grid provided 648 cases. Searches and comparisons brought the total to 985. Each row records a distinct combination of inputs. One required violation ruled out a configuration. With no demonstrated violation, any unresolved requirement still prevented admission.</p>
+<p>For example, compare <code>GG12-d5ae370ca94d8fb1</code> and <code>GG12-6ea427535c2ddb07</code> in the table. Moving the kiosk reduced the mean walk from 126.38 m to 89.13 m, but it also reduced pit separation from 25.30 m to 10.45 m. The first case had seven unresolved checks. The second failed the separation screen.</p>
+<h2>Check the evidence</h2>
+<p><a href="designs.csv">Download all 985 rows (CSV)</a> · <a href="pareto.csv">Inspect the empty Pareto table (CSV)</a></p>
+<p>Save both CSV files and <a href="check.py" download>the Python checker</a> together. Run <code>python check.py</code> with Python 3.10 or later to verify file hashes, outcomes and counts. This checks saved results. Repeating the simulations requires the separate research archive.</p>
+<p>Independent computational research · No peer review claimed. The paper and simulation environment are separate from this dataset.</p>
+<p>Dataset and text · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</main></body></html>
