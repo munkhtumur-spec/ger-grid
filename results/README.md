@@ -1,0 +1,1 @@
+Each row in classifications.csv records one configuration ID, its classification and the counts of failed and unverified checks. Run `python verify_results.py` from the repository root to compare these fields with the original design table.
